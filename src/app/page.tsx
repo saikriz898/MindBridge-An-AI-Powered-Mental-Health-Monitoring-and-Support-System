@@ -12,12 +12,13 @@ import {
   Lock,
   Search
 } from "lucide-react";
+import { MobileNav } from "@/components/mobile/MobileNav";
 
 export default function LandingPage() {
   return (
     <div className="flex flex-col min-h-screen bg-[#050505]">
       {/* Cinematic Navigation */}
-      <header className="fixed top-0 w-full z-50 glass border-b-0 px-4 py-4 sm:px-12 flex items-center justify-between">
+      <header className="fixed top-0 w-full z-50 glass border-b-0 px-6 py-4 sm:px-12 flex items-center justify-between">
         <Link href="/" className="flex items-center gap-2">
           <div className="bg-primary p-1.5 rounded-lg">
             <Brain className="h-6 w-6 text-white" />
@@ -29,11 +30,14 @@ export default function LandingPage() {
           <Link href="#how-it-works" className="hover:text-white transition-colors">How it Works</Link>
           <Link href="/resources" className="hover:text-white transition-colors">Resources</Link>
         </nav>
-        <div className="flex items-center gap-4">
-          <Link href="/login" className="text-sm font-medium text-white/70 hover:text-white px-4 py-2">Sign In</Link>
-          <Button className="rounded-full px-6 bg-primary text-white hover:bg-primary/90" >
+        <div className="flex items-center gap-2 sm:gap-4">
+          <div className="hidden sm:flex items-center gap-4">
+            <Link href="/login" className="text-sm font-medium text-white/70 hover:text-white px-4 py-2">Sign In</Link>
+          </div>
+          <Button className="rounded-full px-6 bg-primary text-white hover:bg-primary/90 hidden sm:flex" >
             <Link href="/register">Get Started</Link>
           </Button>
+          <MobileNav />
         </div>
       </header>
 

@@ -40,7 +40,7 @@ export function Sidebar() {
   };
 
   return (
-    <div className="flex h-[calc(100vh-2rem)] w-72 flex-col glass-panel m-4 rounded-[2.5rem] overflow-hidden sticky top-4 border-white/5">
+    <div className="hidden md:flex h-[calc(100vh-2rem)] w-72 flex-col glass-panel m-4 rounded-[2.5rem] overflow-hidden sticky top-4 border-white/5">
       <div className="p-8">
         <Link href="/dashboard" className="flex items-center gap-3 group">
           <div className="bg-primary p-2 rounded-2xl shadow-lg shadow-primary/20 transition-transform group-hover:scale-110 duration-500">
